@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #ffffff;
+    --foreground: #171717;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --background: #0a0a0a;
+      --foreground: #ededed;
+    }
+  }
+
+  /* If you're using Geist fonts, make sure to import them in your layout or _app file */
+  :root {
+    --font-sans: var(
+      --font-geist-sans,
+      ui-sans-serif,
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      Roboto,
+      "Helvetica Neue",
+      Arial,
+      sans-serif
+    );
+    --font-mono: var(
+      --font-geist-mono,
+      ui-monospace,
+      SFMono-Regular,
+      Menlo,
+      Monaco,
+      Consolas,
+      "Liberation Mono",
+      "Courier New",
+      monospace
+    );
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+/* Custom button styles */
+.btn-sm-edit {
+  --bs-btn-padding-y: 0.01rem !important;
+  --bs-btn-padding-x: 0.35rem !important;
+  --bs-btn-font-size: 0.85rem !important;
+}
+.btn-sm-delete {
+  --bs-btn-padding-y: 0.01rem !important;
+  --bs-btn-padding-x: 0.35rem !important;
+  --bs-btn-font-size: 0.85rem !important;
+}
+.row-action {
+  --bs-gutter-x: -2rem !important;
+}
